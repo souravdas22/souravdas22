@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sourav Das 👋
 
-<!--
-**souravdas22/souravdas22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend Developer | Node.js | Express.js
 
-Here are some ideas to get you started:
+Backend developer with 2+ years of professional experience
+building REST APIs and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+- Node.js / Express.js
+- MongoDB / PostgreSQL
+- Redis
+- Kafka / RabbitMQ
+- Docker
+- REST APIs
+
+### Currently learning
+
+- Java
+- Data Structures & Algorithms
+- System Design
+- AWS
+- Backend scalability
+
+### Featured Projects
+
+Coming soon...
+
+### Connect
+[LinkedIn] - https://www.linkedin.com/in/sourav-das-201596215/
